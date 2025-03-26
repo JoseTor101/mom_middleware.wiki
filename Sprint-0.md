@@ -2,6 +2,11 @@
 ## 1.1 Description and problem scope
 ## 1.2 Solution summary
 ## 1.3 Project people and roles
+**Name** | **Institutional Email** | **Role**
+--- | --- | ---
+Jose Alejandro Tordecilla | jatordeciz@eafit.edu.co | Scrum master / Developer
+Katherin Nathalia Allin Murillo | knallinm@eafit.edu.co | Developer
+Juan Andrés Montoya Galeano | jamontoya2@eafit.edu.co | Developer
 ## 1.4 Glossary
 
 # 2. Requirements
