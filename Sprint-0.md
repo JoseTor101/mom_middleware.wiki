@@ -198,6 +198,10 @@ The project aims to design and implement a **cluster-based Message-Oriented Midd
 - Middleware deployed and tested in AWS environment.
 - Code hosted in GitHub with traceable contributions.
 
+### 3.3.4 Abstraction
+<img src="https://github.com/user-attachments/assets/fa134d86-4a42-4ab0-b1ec-aebc3146c137" width=400/>
+
+
 ## 3.4 System Dimensions & Non-Functional Requirements
 ### 3.4.1 System Dimensions
 - **Scalability**: Cluster-based deployment with horizontal scaling.
