@@ -1,5 +1,36 @@
 # 1. MOM Implementation
 
+The MOM (Message-Oriented Middleware) implementation provides a distributed messaging system built in Python using gRPC for communication and Redis for data storage. It follows a master-node architecture with failover capabilities.
+
+## Key Components:
+
+- **MasterNode**: Central coordinator for managing message distribution and node registration
+- **MOMInstance**: Individual service node that can process messages and potentially become master
+- **GlobalTopicRegistry**: Redis-based registry for managing topics and partitions
+- **StateManager**: Handles persistent state storage across restarts
+
+## Core Technologies:
+
+- **gRPC**: Used for efficient inter-node communication with protocol buffers
+- **Redis**: Provides shared state and message storage across the cluster
+- **Threading**: Python's threading library for concurrent processing
+- **Socket**: For network communication and connectivity verification
+
+## Core Functions:
+
+- **register_master()**: Registers a node as the master in Redis and ensures uniqueness
+- **register_with_master_node()**: Individual nodes connect to the master via gRPC
+- **create_topic()**: Creates a new topic with specified partitions across the cluster
+- **send_message_to_topic()**: Routes messages to appropriate partitions using round-robin load balancing
+- **health_check_instances()**: Monitors node availability and removes dead nodes
+- **participate_in_leader_election()**: Implements master node failover via distributed election
+
+## Failover Mechanism:
+
+The system includes an automatic failover process where nodes monitor the master's health. If the master becomes unresponsive, nodes participate in a leader election using Redis locks and priority values to ensure only one node becomes the new master.
+
+This implementation efficiently handles message distribution in a distributed environment with automatic recovery from node failures.
+
 # 2. Queue Implementation
 This code implements a **message queue service** in Python using **threading** to ensure synchronization between threads through a lock (`threading.Lock`).  
 
