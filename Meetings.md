@@ -11,3 +11,5 @@
 ## Sprint 3: April 8 - 13
 - **Sprint achievements and compromises** : [Meeting recording](https://eafit-my.sharepoint.com/:v:/g/personal/jatordeciz_eafit_edu_co/EdIshtOaBEVFr0cg2g0_VV8BNxDm7PDVVSCEP--SM8L4WQ?e=GoGx57&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
+## Final Sprint: April 14 - 20
+- **Achievements:** [Meeting recording](https://eafit-my.sharepoint.com/:v:/g/personal/jatordeciz_eafit_edu_co/EZQm5RN54GRFkNUOm_qo4zsBagi2tKPac8WxS0NrSAz6ig?e=4cxHHR&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
