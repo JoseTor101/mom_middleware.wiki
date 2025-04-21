@@ -18,12 +18,12 @@ The MOM (Message-Oriented Middleware) implementation provides a distributed mess
 
 ## Core Functions:
 
-- **register_master()**: Registers a node as the master in Redis and ensures uniqueness
-- **register_with_master_node()**: Individual nodes connect to the master via gRPC
-- **create_topic()**: Creates a new topic with specified partitions across the cluster
-- **send_message_to_topic()**: Routes messages to appropriate partitions using round-robin load balancing
-- **health_check_instances()**: Monitors node availability and removes dead nodes
-- **participate_in_leader_election()**: Implements master node failover via distributed election
+- `register_master()`: Registers a node as the master in Redis and ensures uniqueness
+- `register_with_master_node()`: Individual nodes connect to the master via gRPC
+- `create_topic()`: Creates a new topic with specified partitions across the cluster
+- `send_message_to_topic()`: Routes messages to appropriate partitions using round-robin load balancing
+- `health_check_instances()`: Monitors node availability and removes dead nodes
+- `participate_in_leader_election()`: Implements master node failover via distributed election
 
 ## Failover Mechanism:
 
