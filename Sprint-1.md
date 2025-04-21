@@ -14,4 +14,43 @@ The main code (`if __name__ == "__main__":`) provides a **command-line interface
 
 # 3. Topic Implementation
 
+The Topic Implementation handles message distribution across partitions and provides topic management functionality.
+
+### Key Components:
+- **GlobalTopicRegistry**: Central registry for managing topics stored in Redis
+- **Partitioning**: Messages are distributed across partitions using hash-based routing
+- **State Management**: Persistent state storage using JSON files
+
+### Core Functions:
+- `create_topic(topic_name, num_partitions)`: Creates a new topic with specified partitions
+- `enqueue_message(topic_name, message)`: Routes messages to partitions based on hash value
+- `dequeue_message(topic_name, partition)`: Retrieves messages from specific partitions
+- `get_all_messages_from_topic(topic_name)`: Retrieves all messages across all partitions
+- `get_partition_stats(topic_name)`: Returns message distribution statistics
+
+### Technologies:
+- **Redis**: Used for distributed topic and message storage
+- **Partitioning**: Implements hash-based sharding for message distribution
+- **JSON**: State persistence for system recovery
+
 # 4. Client Implementation
+
+The Client Implementation provides RESTful access to the message queuing system and includes authentication.
+
+### Key Components:
+- **REST API**: FastAPI interface for interacting with the message queue
+- **Authentication**: JWT-based authentication system
+- **CLI Interface**: Command-line client for interactive usage
+
+### Core Functions:
+- `register_node()`: Adds a new node to the cluster
+- `create_topic()`: Creates a new message topic
+- `send_message()`: Publishes a message to a topic
+- `subscribe_to_topic()`: Retrieves messages from a topic
+- `get_connection_info()`: Provides instructions for remote nodes
+
+### Technologies:
+- **FastAPI**: High-performance REST API framework
+- **JWT**: Secure authentication token system
+- **gRPC**: For inter-node communication
+- **Redis**: Distributed state management
